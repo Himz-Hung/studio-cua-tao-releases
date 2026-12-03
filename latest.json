@@ -1,19 +1,16 @@
 {
-  "version": "1.1.2",
-  "commit": "6640e87030f57ecda11be9db55ad3f5fb5d95c86",
-  "date": "2026-12-03T09:59:46.186Z",
+  "version": "1.1.3",
+  "commit": "cb484e3461fe4b8c8b83e190cadc00d0a13335de",
+  "date": "2026-12-03T15:41:45.475Z",
   "notes": [
-    "Vietsub: màn đầu hỏi \"Muốn làm tới đâu?\" — Video vietsub, Chỉ file .srt (để kéo vào CapCut) hoặc Chỉ chữ gốc; app và Claude dừng đúng bước đã chọn, đổi được giữa chừng.",
-    "Nút \"Chỉ làm .srt\": dịch nốt rồi xuất file phụ đề, mở sẵn thư mục để kéo vào CapCut.",
-    "Tẩy phụ đề font nét mảnh không còn sót nửa chữ.",
-    "Khi bước kiểm nghi còn sót chữ: hiện ảnh các khung bị nghi để xem tận mắt, có nút \"Vẫn gắn chữ\" (không phải tẩy lại từ đầu).",
-    "Quét lại cùng video giữ nguyên bản dịch đã làm."
+    "Sửa lỗi quét phụ đề bị dừng với thông báo \"expected non-empty vector\" ở một số video (chữ trắng trên nền gần một màu).",
+    "Chọn đích \"Chỉ file .srt\": các bước chỉ còn tới Xuất .srt, không còn nút gắn chữ vào video; xuất xong hiện thẻ \"Đã xuất file .srt\" kèm nút mở thư mục để kéo vào CapCut."
   ],
   "assets": {
     "darwin-arm64": {
-      "url": "https://github.com/Himz-Hung/studio-cua-tao-releases/releases/download/v1.1.2/StudioCuaTao-1.1.2-arm64.dmg",
-      "size": 189366952,
-      "sha256": "af38446e771ebde46bfcfc8b138fbde23c549396876b8787510e4fdcbd01fd21"
+      "url": "https://github.com/Himz-Hung/studio-cua-tao-releases/releases/download/v1.1.3/StudioCuaTao-1.1.3-arm64.dmg",
+      "size": 189374667,
+      "sha256": "b36a5b83ecf7c7d31d5614ac66861a2821417d5e9034dcc696a806d3d63b4451"
     }
   }
 }

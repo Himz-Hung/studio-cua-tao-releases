@@ -1,5 +1,12 @@
 # Thay đổi
 
+## 1.1.3 — 2026-12-03
+
+- Sửa lỗi quét phụ đề bị dừng với thông báo "expected non-empty vector" ở một số video (chữ trắng trên nền gần một màu).
+- Chọn đích "Chỉ file .srt": các bước chỉ còn tới Xuất .srt, không còn nút gắn chữ vào video; xuất xong hiện thẻ "Đã xuất file .srt" kèm nút mở thư mục để kéo vào CapCut.
+
+[Tải về](https://github.com/Himz-Hung/studio-cua-tao-releases/releases/download/v1.1.3/StudioCuaTao-1.1.3-arm64.dmg)
+
 ## 1.1.2 — 2026-12-03
 
 - Vietsub: màn đầu hỏi "Muốn làm tới đâu?" — Video vietsub, Chỉ file .srt (để kéo vào CapCut) hoặc Chỉ chữ gốc; app và Claude dừng đúng bước đã chọn, đổi được giữa chừng.
