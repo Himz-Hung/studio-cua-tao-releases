@@ -1,5 +1,22 @@
 # Thay đổi
 
+## 1.1.0 — 2026-12-03
+
+- Vietsub nghe giọng nói: làm phụ đề cho video không có chữ in sẵn — tự tách nhạc nền, nhận ra tiếng nói (Trung, Hàn, Nhật, Anh…) và từng người nói.
+- Đặt tên người nói và chọn hiện tên hoặc màu chữ theo người trên phụ đề; có "Chỉ dịch người này" để giữ lời một người.
+- Video đã có phụ đề gốc: app tự nhận ra, đặt chữ Việt ngay phía trên hoặc che phụ đề gốc đi.
+- Màn soát: lọc câu máy nghe chưa chắc, lọc theo người nói, bảng tên riêng để dịch tên nhân vật thống nhất.
+- Bấm mốc giờ của một câu để xem đúng khúc đó trong video, có chữ Việt hiện thử trên hình.
+- Tự thêm câu phụ đề vào một đoạn bất kỳ: chọn đoạn ngay trên video bằng thanh thời gian.
+- Lật ngang video khi xuất (như soi gương), chữ Việt vẫn xuôi.
+- Che chữ cũ bằng nền (kính mờ, hộp màu, dải ngang) thay cho tẩy — nhanh hơn nhiều; hộp chọn có ảnh xem thử.
+- Xuất thêm file phụ đề rời .srt.
+- Quét phụ đề nhanh hơn, không còn đứng ở 2%; báo rõ khi video không có phụ đề in sẵn.
+- Xuất video đỡ nóng máy hơn; máy không ngủ giữa chừng khi đang chạy.
+- Hiện thời gian từng bước và tổng thời gian xử lý mỗi video.
+
+[Tải về](https://github.com/Himz-Hung/studio-cua-tao-releases/releases/download/v1.1.0/StudioCuaTao-1.1.0-arm64.dmg)
+
 ## 1.0.0 — 2026-11-30
 
 - Mở app là một ô chat: nói với Claude việc cần làm, Claude mở đúng mục và làm cùng bạn.

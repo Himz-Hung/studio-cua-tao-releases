@@ -1,21 +1,26 @@
 {
-  "version": "1.0.0",
-  "commit": "64725d5e065b3a1a6482e224749dc13bfbed1e04",
-  "date": "2026-11-30T13:33:22.652Z",
+  "version": "1.1.0",
+  "commit": "65fd99de97106887826c8e738e13b97152f66f32",
+  "date": "2026-12-03T06:52:11.755Z",
   "notes": [
-    "Mở app là một ô chat: nói với Claude việc cần làm, Claude mở đúng mục và làm cùng bạn.",
-    "Vietsub: tẩy phụ đề cứng trong video và gắn phụ đề tiếng Việt, kiểm từng khung hình.",
-    "Làm phim ngắn: Claude làm đạo diễn; hình, giọng, nhạc lấy qua trình duyệt hoặc Claude vẽ bằng code — không cần key API.",
-    "Dựng clip theo nhạc: Claude tự soạn và xuất video từ footage của bạn.",
-    "Trí nhớ: Claude học từ góp ý của bạn (luôn hỏi trước khi ghi nhớ), xem và sửa ở màn Trí nhớ.",
-    "Kiểm tra máy, hướng dẫn cài đặt, giao diện sáng/tối, thông báo khi việc dài xong, sao lưu và gửi báo lỗi.",
-    "App tự báo khi có bản mới."
+    "Vietsub nghe giọng nói: làm phụ đề cho video không có chữ in sẵn — tự tách nhạc nền, nhận ra tiếng nói (Trung, Hàn, Nhật, Anh…) và từng người nói.",
+    "Đặt tên người nói và chọn hiện tên hoặc màu chữ theo người trên phụ đề; có \"Chỉ dịch người này\" để giữ lời một người.",
+    "Video đã có phụ đề gốc: app tự nhận ra, đặt chữ Việt ngay phía trên hoặc che phụ đề gốc đi.",
+    "Màn soát: lọc câu máy nghe chưa chắc, lọc theo người nói, bảng tên riêng để dịch tên nhân vật thống nhất.",
+    "Bấm mốc giờ của một câu để xem đúng khúc đó trong video, có chữ Việt hiện thử trên hình.",
+    "Tự thêm câu phụ đề vào một đoạn bất kỳ: chọn đoạn ngay trên video bằng thanh thời gian.",
+    "Lật ngang video khi xuất (như soi gương), chữ Việt vẫn xuôi.",
+    "Che chữ cũ bằng nền (kính mờ, hộp màu, dải ngang) thay cho tẩy — nhanh hơn nhiều; hộp chọn có ảnh xem thử.",
+    "Xuất thêm file phụ đề rời .srt.",
+    "Quét phụ đề nhanh hơn, không còn đứng ở 2%; báo rõ khi video không có phụ đề in sẵn.",
+    "Xuất video đỡ nóng máy hơn; máy không ngủ giữa chừng khi đang chạy.",
+    "Hiện thời gian từng bước và tổng thời gian xử lý mỗi video."
   ],
   "assets": {
     "darwin-arm64": {
-      "url": "https://github.com/Himz-Hung/studio-cua-tao-releases/releases/download/v1.0.0/StudioCuaTao-1.0.0-arm64.dmg",
-      "size": 184651491,
-      "sha256": "067d46ab6aed6ba28e7b9eebc549af528990762315352cdd5b2ba291ac324e37"
+      "url": "https://github.com/Himz-Hung/studio-cua-tao-releases/releases/download/v1.1.0/StudioCuaTao-1.1.0-arm64.dmg",
+      "size": 189367503,
+      "sha256": "5d443cffc56ad72309ce05715e806a7813a4cc98cb3c2d272c89276514c781ff"
     }
   }
 }
