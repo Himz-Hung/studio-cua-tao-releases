@@ -1,5 +1,15 @@
 # Thay đổi
 
+## 1.1.2 — 2026-12-03
+
+- Vietsub: màn đầu hỏi "Muốn làm tới đâu?" — Video vietsub, Chỉ file .srt (để kéo vào CapCut) hoặc Chỉ chữ gốc; app và Claude dừng đúng bước đã chọn, đổi được giữa chừng.
+- Nút "Chỉ làm .srt": dịch nốt rồi xuất file phụ đề, mở sẵn thư mục để kéo vào CapCut.
+- Tẩy phụ đề font nét mảnh không còn sót nửa chữ.
+- Khi bước kiểm nghi còn sót chữ: hiện ảnh các khung bị nghi để xem tận mắt, có nút "Vẫn gắn chữ" (không phải tẩy lại từ đầu).
+- Quét lại cùng video giữ nguyên bản dịch đã làm.
+
+[Tải về](https://github.com/Himz-Hung/studio-cua-tao-releases/releases/download/v1.1.2/StudioCuaTao-1.1.2-arm64.dmg)
+
 ## 1.1.1 — 2026-12-03
 
 - Vietsub đọc được phụ đề font viết tay / thư pháp (phim cổ trang…): đọc đủ chữ hơn hẳn, tẩy / che phủ trọn câu.

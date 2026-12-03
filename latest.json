@@ -1,21 +1,19 @@
 {
-  "version": "1.1.1",
-  "commit": "1d4befeaf2347d4efaab5ec198733b6602283b6e",
-  "date": "2026-12-03T08:16:41.859Z",
+  "version": "1.1.2",
+  "commit": "6640e87030f57ecda11be9db55ad3f5fb5d95c86",
+  "date": "2026-12-03T09:59:46.186Z",
   "notes": [
-    "Vietsub đọc được phụ đề font viết tay / thư pháp (phim cổ trang…): đọc đủ chữ hơn hẳn, tẩy / che phủ trọn câu.",
-    "Tự dò thêm những câu phụ đề bị sót trên nền rối (song cửa, lá cây…) và gộp câu bị tách đôi.",
-    "Nghe giọng nói: tên nhân vật bị nghe thành nhiều chữ đồng âm giờ được gom về một cách viết; lưu bảng tên riêng là chữ gốc tự sửa theo bảng.",
-    "Bỏ câu ma trên đoạn nhạc mở đầu.",
-    "Claude dịch có hồn hơn: đọc hết câu chuyện trước, chọn giọng và xưng hô theo thể loại (cổ trang, hiện đại, vlog…), thêm cảm xúc, đọc lại như người xem.",
-    "Nút \"Trau chuốt bản dịch\" ở màn soát: nhờ Claude đọc lại và làm câu mượt hơn.",
-    "Lần đầu quét / nghe sau khi cập nhật, app tự cài thêm bộ đọc chữ mới (khoảng 40 MB, cần mạng)."
+    "Vietsub: màn đầu hỏi \"Muốn làm tới đâu?\" — Video vietsub, Chỉ file .srt (để kéo vào CapCut) hoặc Chỉ chữ gốc; app và Claude dừng đúng bước đã chọn, đổi được giữa chừng.",
+    "Nút \"Chỉ làm .srt\": dịch nốt rồi xuất file phụ đề, mở sẵn thư mục để kéo vào CapCut.",
+    "Tẩy phụ đề font nét mảnh không còn sót nửa chữ.",
+    "Khi bước kiểm nghi còn sót chữ: hiện ảnh các khung bị nghi để xem tận mắt, có nút \"Vẫn gắn chữ\" (không phải tẩy lại từ đầu).",
+    "Quét lại cùng video giữ nguyên bản dịch đã làm."
   ],
   "assets": {
     "darwin-arm64": {
-      "url": "https://github.com/Himz-Hung/studio-cua-tao-releases/releases/download/v1.1.1/StudioCuaTao-1.1.1-arm64.dmg",
-      "size": 189360980,
-      "sha256": "610a73f5a773cfd1d7696ea9fd146bd7be9d836e9f2887fad17c44f3370f7723"
+      "url": "https://github.com/Himz-Hung/studio-cua-tao-releases/releases/download/v1.1.2/StudioCuaTao-1.1.2-arm64.dmg",
+      "size": 189366952,
+      "sha256": "af38446e771ebde46bfcfc8b138fbde23c549396876b8787510e4fdcbd01fd21"
     }
   }
 }
