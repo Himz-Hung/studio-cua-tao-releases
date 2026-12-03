@@ -1,5 +1,17 @@
 # Thay đổi
 
+## 1.1.1 — 2026-12-03
+
+- Vietsub đọc được phụ đề font viết tay / thư pháp (phim cổ trang…): đọc đủ chữ hơn hẳn, tẩy / che phủ trọn câu.
+- Tự dò thêm những câu phụ đề bị sót trên nền rối (song cửa, lá cây…) và gộp câu bị tách đôi.
+- Nghe giọng nói: tên nhân vật bị nghe thành nhiều chữ đồng âm giờ được gom về một cách viết; lưu bảng tên riêng là chữ gốc tự sửa theo bảng.
+- Bỏ câu ma trên đoạn nhạc mở đầu.
+- Claude dịch có hồn hơn: đọc hết câu chuyện trước, chọn giọng và xưng hô theo thể loại (cổ trang, hiện đại, vlog…), thêm cảm xúc, đọc lại như người xem.
+- Nút "Trau chuốt bản dịch" ở màn soát: nhờ Claude đọc lại và làm câu mượt hơn.
+- Lần đầu quét / nghe sau khi cập nhật, app tự cài thêm bộ đọc chữ mới (khoảng 40 MB, cần mạng).
+
+[Tải về](https://github.com/Himz-Hung/studio-cua-tao-releases/releases/download/v1.1.1/StudioCuaTao-1.1.1-arm64.dmg)
+
 ## 1.1.0 — 2026-12-03
 
 - Vietsub nghe giọng nói: làm phụ đề cho video không có chữ in sẵn — tự tách nhạc nền, nhận ra tiếng nói (Trung, Hàn, Nhật, Anh…) và từng người nói.
