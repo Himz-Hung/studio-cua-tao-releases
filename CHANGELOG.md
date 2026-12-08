@@ -1,5 +1,13 @@
 # Thay đổi
 
+## 1.1.4 — 2026-12-08
+
+- Quét phụ đề: nhận được phụ đề nằm lệch trái/phải theo người nói (hay gặp ở phim hoạt hình AI Trung Quốc), trước đây bị sót nhiều câu.
+- Nghe giọng nói: sửa lỗi dừng giữa chừng với thông báo "UnicodeDecodeError" ở một số video tiếng Trung.
+- Dòng tiến trình không còn hiện ký tự lạ "�" khi có chữ Hán.
+
+[Tải về](https://github.com/Himz-Hung/studio-cua-tao-releases/releases/download/v1.1.4/StudioCuaTao-1.1.4-arm64.dmg)
+
 ## 1.1.3 — 2026-12-03
 
 - Sửa lỗi quét phụ đề bị dừng với thông báo "expected non-empty vector" ở một số video (chữ trắng trên nền gần một màu).
